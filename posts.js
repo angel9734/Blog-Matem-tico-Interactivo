@@ -27,4 +27,32 @@ const publicaciones = [
     fecha: "2026-10-29",
     resumen: "Ecuaciones de primer grado."
   },
+  {
+    id: "05mat",
+    titulo: "Matrices I",
+    archivo: "entradas/matrices1.js",
+    fecha: "2026-12-08",
+    resumen: "Definición, tipos, operaciones, transpuesta e inversa 2×2."
+  },
+  {
+    id: "06mat",
+    titulo: "Matrices II",
+    archivo: "entradas/matrices2.js",
+    fecha: "2026-12-08",
+    resumen: "Determinantes: 2×2, Sarrus y cofactores."
+  },
+  {
+    id: "07mat",
+    titulo: "Matrices III",
+    archivo: "entradas/matrices3.js",
+    fecha: "2026-12-08",
+    resumen: "Sistemas de ecuaciones, Gauss y Gauss-Jordan."
+  },
+  {
+    id: "08mat",
+    titulo: "Matrices IV",
+    archivo: "entradas/matrices4.js",
+    fecha: "2026-12-08",
+    resumen: "Inversa n×n, Cramer, ecuaciones cuadráticas y matriciales."
+  },
 ];
